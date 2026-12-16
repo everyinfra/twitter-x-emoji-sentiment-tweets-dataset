@@ -1,0 +1,330 @@
+{
+  "repo": "twitter-x-emoji-sentiment-tweets-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "backhand_index_pointing_right.parquet",
+      "rows": 20332,
+      "bytes": 1618124,
+      "columns": [
+        {
+          "column": "Text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column2",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "check_mark_button.parquet",
+      "rows": 20170,
+      "bytes": 1407368,
+      "columns": [
+        {
+          "column": "Text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column2",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "check_mark.parquet",
+      "rows": 51376,
+      "bytes": 1339773,
+      "columns": [
+        {
+          "column": "Text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column2",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column3",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column4",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column5",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column6",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "egg.parquet",
+      "rows": 19961,
+      "bytes": 1228775,
+      "columns": [
+        {
+          "column": "Text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column2",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "pile_of_poo.parquet",
+      "rows": 20092,
+      "bytes": 1337995,
+      "columns": [
+        {
+          "column": "Text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column2",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column3",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column4",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column5",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column6",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "party_popper.parquet",
+      "rows": 37516,
+      "bytes": 1107928,
+      "columns": [
+        {
+          "column": "Text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column2",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column3",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column4",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "middle_finger.parquet",
+      "rows": 28632,
+      "bytes": 1237691,
+      "columns": [
+        {
+          "column": "Text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column01",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column02",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column03",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column04",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column05",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column06",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column07",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column08",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column09",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column10",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column11",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column12",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column13",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column14",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column15",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column16",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column17",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column18",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column19",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column20",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column21",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column22",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column23",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column24",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column25",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column26",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column27",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column28",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column29",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column30",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column31",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "partying_face.parquet",
+      "rows": 20014,
+      "bytes": 1156319,
+      "columns": [
+        {
+          "column": "Text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column2",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column3",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column4",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
